@@ -1,0 +1,24 @@
+node_modules
+
+# Laravel environment and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Local databases
+/database/*.sqlite
+/database/*.sqlite-*
+
+# Generated files
+/public/build/
+/public/hot
+/storage/*.key
+
+# Laravel temporary files
+/bootstrap/cache/*.php
+/storage/framework/*
+/storage/logs/*
